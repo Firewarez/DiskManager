@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build
+bin/
+obj/
+out/
+
+# Rider/IDE
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+packages/
+
+# VS Code
+.vscode/
+
+# Logs / temp
+*.log
+*.tmp
